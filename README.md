@@ -13,7 +13,7 @@ Two free, open-source indicators for prop-firm accounts. Both put the rule math 
 
 **NinjaTrader 8:** download [`ninjatrader8/SCHQ_PropTools_NT8.zip`](ninjatrader8/SCHQ_PropTools_NT8.zip), then in NinjaTrader: Tools > Import > NinjaScript Add-On, pick the zip. Both indicators appear under Indicators. The zip holds the source code (no compiled DLL).
 
-**MetaTrader 5:** copy the `.mq5` files into `MQL5\Indicators` (File > Open Data Folder in MT5), open them in MetaEditor and press F7 to compile. The Consistency Rule Tracker is also on the MQL5 Code Base: [mql5.com/en/code/79416](https://www.mql5.com/en/code/79416) (Prop Rule Guard is in review there).
+**MetaTrader 5:** copy the `.mq5` files into `MQL5\Indicators` (File > Open Data Folder in MT5), open them in MetaEditor and press F7 to compile. Both are also free on the MQL5 Market, so you can install them from inside MetaTrader 5: [Prop Rule Guard](https://www.mql5.com/en/market/product/220211) and [Consistency Rule Tracker](https://www.mql5.com/en/market/product/220212). The Consistency Rule Tracker source is also on the MQL5 Code Base: [mql5.com/en/code/79416](https://www.mql5.com/en/code/79416).
 
 ## Prop Rule Guard
 
